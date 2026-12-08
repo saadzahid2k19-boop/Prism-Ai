@@ -1,0 +1,8 @@
+image,question,expected
+01_article.png,What does the word 'inflation' mean in this article?,price|prices
+02_table.png,Which product is the most expensive?,headphones
+03_chart.png,Which month had the highest sales?,dec
+04_code.png,What does this program print?,6
+05_small_text.png,What is the deadline for project proposals?,14 march|march 14|14/3|14 mar
+06_error.png,What problem is this error message about?,disk|space|full
+07_invoice.png,What is the total amount due?,"1,250|1250"
