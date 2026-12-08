@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+test_capture.jpg
+.env
+error.log
+config.json
+Prism AI notes.md
